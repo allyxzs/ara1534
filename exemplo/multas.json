@@ -1,0 +1,32 @@
+{
+  "referenceDate": "2026-12-18",
+  "fines": [
+    {
+      "code": "745-50",
+      "description": "Speeding up to 20% over the limit",
+      "severity": "medium",
+      "points": 4,
+      "amount": 130.16,
+      "dueDate": "2026-12-28",
+      "status": "open"
+    },
+    {
+      "code": "605-01",
+      "description": "Running a red light",
+      "severity": "very serious",
+      "points": 7,
+      "amount": 293.47,
+      "dueDate": "2027-01-09",
+      "status": "appeal"
+    },
+    {
+      "code": "554-11",
+      "description": "Parking in a prohibited place",
+      "severity": "medium",
+      "points": 4,
+      "amount": 130.16,
+      "dueDate": "2026-12-20",
+      "status": "open"
+    }
+  ]
+}
